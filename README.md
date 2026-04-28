@@ -23,7 +23,7 @@ The system enables users to:
 ✅ Use a premium Flask web interface  
 ✅ Maintain software quality through automated testing
 
-This project simulates how modern fintech platforms use AI for personal finance intelligence. :contentReference[oaicite:0]{index=0}
+This project simulates how modern fintech platforms use AI for personal finance intelligence. 
 
 ---
 
