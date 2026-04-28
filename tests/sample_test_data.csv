@@ -1,0 +1,5 @@
+City,Category,Merchant,Payment_Mode,Date,Amount
+Pune,Groceries,DMart,UPI-PhonePe,2026-05-14,850
+Delhi,Food,Zomato,UPI-GooglePay,2026-05-18,450
+Mumbai,Shopping,Apple Store,Credit Card,2026-05-31,75000
+Bengaluru,Travel,MakeMyTrip,Credit Card,2026-12-31,18000

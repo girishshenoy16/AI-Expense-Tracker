@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>Prediction Result</h1>
+
+<p class="subtitle">
+AI has analyzed the transaction details successfully.
+</p>
+
+<div class="result-premium">
+
+<div class="result-item">
+<span class="label">Predicted Expense</span>
+<h2>₹{{amount}}</h2>
+</div>
+
+<div class="result-item">
+<span class="label">Overspending Risk</span>
+
+{% if "High" in risk %}
+<h2 class="danger">{{risk}}</h2>
+{% else %}
+<h2 class="safe">{{risk}}</h2>
+{% endif %}
+
+</div>
+
+<div class="recommend-box">
+
+{% if "High" in risk %}
+<p>
+⚠️ Your spending pattern indicates higher-than-normal expense behavior.
+Consider reducing non-essential spending this week.
+</p>
+{% else %}
+<p>
+✅ Your spending pattern looks healthy and under control.
+Keep maintaining your budget discipline.
+</p>
+{% endif %}
+
+</div>
+
+<div class="result-actions">
+<a href="/predict" class="btn">Try Again</a>
+<a href="/dashboard" class="btn secondary">View Dashboard</a>
+</div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>Predict Expense</h1>
+
+<p class="subtitle">
+Enter transaction details. AI will estimate spending behavior and overspending risk.
+</p>
+
+<form method="POST" class="predict-box">
+
+<div class="form-grid">
+
+<input name="City" placeholder="City" required>
+
+<input name="Category" placeholder="Category" required>
+
+<input name="Merchant" placeholder="Merchant" required>
+
+<input name="Payment_Mode" placeholder="Payment Mode" required>
+
+<input type="date" name="Date" required>
+
+<input type="number" step="0.01" name="Amount" placeholder="Amount Spent ₹" required>
+
+</div>
+
+<div class="form-submit">
+<button type="submit">Predict Now</button>
+</div>
+
+</form>
+
+{% endblock %}

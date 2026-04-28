@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>Expense Analytics Dashboard</h1>
+
+<div class="card-grid">
+
+<div class="card">
+<h3>Total Spend</h3>
+<p>₹{{total}}</p>
+</div>
+
+<div class="card">
+<h3>Average Spend</h3>
+<p>₹{{avg}}</p>
+</div>
+
+<div class="card">
+<h3>Users</h3>
+<p>{{users}}</p>
+</div>
+
+<div class="card">
+<h3>Transactions</h3>
+<p>{{txns}}</p>
+</div>
+
+</div>
+
+<h2>EDA Charts</h2>
+
+<div class="chart-grid">
+
+<img src="/outputs/eda_charts/category_spend.png">
+<img src="/outputs/eda_charts/monthly_trend.png">
+
+<img src="/outputs/eda_charts/city_spend.png">
+<img src="/outputs/eda_charts/payment_mode.png">
+
+</div>
+
+<h2>Model Evaluation Charts</h2>
+
+<div class="chart-grid">
+
+<img src="/outputs/charts/reg_actual_vs_predicted.png">
+<img src="/outputs/charts/reg_residual_plot.png">
+
+<img src="/outputs/charts/cls_confusion_matrix.png">
+<img src="/outputs/charts/cls_roc_curve.png">
+
+</div>
+
+{% endblock %}
